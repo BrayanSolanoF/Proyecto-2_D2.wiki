@@ -6,7 +6,7 @@
 * Yo como usuario quiero un juego de aventuras en un templo para hacer al juego atractivo.
 * Yo como usuario quiero que el juego funcione en la red para para no depender mucho del procesamiento local.
 * Yo como usuario quiero un minimapa se actualice constantemente para ubicar mejor al jugador.
-* Yo como usuario quiero que se actualice constantemente la información del HUD para mantener informado al jugador. Yo como usuario quiero que la cámara está centrada en el personaje para que se más cómodo jugar.
+
 
 **Servidor**
 ***
