@@ -1,1 +1,1 @@
-![Diagrama](https://github.com/BrayanSolanoF/Proyecto-2_D2/blob/master/Dcumentacion/DiagramaDeClases.png)
+![Diagrama](https://github.com/BrayanSolanoF/Proyecto-2_D2/blob/master/DiagramaDeClases.png)
